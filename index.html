@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classical Chinese Women's Bags</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Open Sans', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #f8f5f0, #fffdf9);
+            color: #222;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header styles */
+        header {
+            background: linear-gradient(to right, #FF0000 70%, #FF3333);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 50%;
+            height: 50%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50" height="50" opacity="0.1"><path d="M30,30 Q50,10 70,30 T90,30 T70,50 T90,70 T70,90 T50,70 T30,90 T10,70 T30,50 T10,30 T30,30" fill="white"/></svg>');
+            opacity: 0.1;
+        }
+        
+        header h1 {
+            font-size: 3.2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        header p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: #FF0000;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        nav li {
+            margin: 0 1.2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0.8rem;
+            border-radius: 4px;
+        }
+        
+        nav a:hover, nav a.active {
+            background-color: rgba(255, 255, 255, 0.3);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* Hero Banner */
+        .hero-banner {
+            width: 100%;
+            height: 600px;
+            background: #f8f8f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FF0000;
+            font-style: italic;
+            font-size: 1.1rem;
+            position: relative;
+            overflow: hidden;
+            margin: 20px 0;
+            border: 2px solid #FF0000;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .hero-banner:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 0, 0, 0.2);
+        }
+        
+        .hero-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        /* Main content */
+        .intro {
+            text-align: center;
+            padding: 4rem 0;
+            background: white url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.05"><path d="M30,30 Q50,10 70,30 T90,30 T70,50 T90,70 T70,90 T50,70 T30,90 T10,70 T30,50 T10,30 T30,30" fill="%23FF0000"/></svg>');
+        }
+        
+        .intro h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #FF0000;
+            font-weight: 300;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .intro h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #FF0000;
+        }
+        
+        .intro p {
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-size: 1.15rem;
+        }
+        
+        /* Gallery section */
+        .gallery {
+            padding: 4rem 0;
+            background: #fff5f5;
+        }
+        
+        .gallery-header {
+            text-align: center;
+            position: relative;
+            margin-bottom: 3rem;
+        }
+        
+        .gallery-flag {
+            width: 400px;
+            height: 250px;
+            margin: 0 auto 20px;
+            background: #f8f8f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #FF0000;
+            border-radius: 8px;
+            color: #FF0000;
+            font-style: italic;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        
+        .gallery-flag:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 0, 0, 0.2);
+        }
+        
+        .gallery-flag img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2.5rem;
+            color: #FF0000;
+            font-weight: 300;
+            position: relative;
+        }
+        
+        .gallery h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #FF0000;
+        }
+        
+        .bag-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        
+        .bag-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-top: 4px solid #FF0000;
+        }
+        
+        .bag-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(255, 0, 0, 0.25);
+            background: linear-gradient(to bottom, #fff, #fff8f8);
+        }
+        
+        .bag-image {
+            height: 250px;
+            background: #f8f8f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FF0000;
+            font-style: italic;
+            font-size: 1.1rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .bag-item:hover .bag-image {
+            transform: scale(1.03);
+        }
+        
+        .bag-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: all 0.3s ease;
+        }
+        
+        .bag-item:hover .bag-image img {
+            transform: scale(1.05);
+        }
+        
+        .bag-image::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.1"><path d="M30,30 Q50,10 70,30 T90,30 T70,50 T90,70 T70,90 T50,70 T30,90 T10,70 T30,50 T10,30 T30,30" fill="%23FF0000"/></svg>');
+        }
+        
+        .bag-info {
+            padding: 1.8rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .bag-item:hover .bag-info {
+            background: rgba(255, 0, 0, 0.03);
+        }
+        
+        .bag-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #FF0000;
+            font-weight: 400;
+            transition: all 0.3s ease;
+        }
+        
+        .bag-item:hover .bag-info h3 {
+            color: #cc0000;
+        }
+        
+        .bag-info p {
+            margin-bottom: 1.2rem;
+            color: #222;
+            transition: all 0.3s ease;
+        }
+        
+        .bag-item:hover .bag-info p {
+            color: #333;
+        }
+
+        .bag-info .size {
+            font-weight: 600;
+            color: #FF0000;
+            margin-top: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .bag-item:hover .bag-info .size {
+            color: #cc0000;
+            transform: scale(1.05);
+        }
+        
+        /* About section */
+        .about {
+            padding: 4rem 0;
+            background: white;
+        }
+        
+        .about h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2.5rem;
+            color: #FF0000;
+            font-weight: 300;
+            position: relative;
+        }
+        
+        .about h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #FF0000;
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .about-content p {
+            margin-bottom: 1.8rem;
+            font-size: 1.15rem;
+            text-align: center;
+            color: #222;
+        }
+        
+        /* Features section */
+        .features {
+            padding: 4rem 0;
+            background: #fff5f5;
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #FF0000;
+            font-weight: 300;
+            position: relative;
+        }
+        
+        .features h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #FF0000;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid #FF0000;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(255, 0, 0, 0.25);
+            background: linear-gradient(to bottom, #fff, #fff8f8);
+        }
+        
+        .feature-item i {
+            font-size: 2.5rem;
+            color: #FF0000;
+            margin-bottom: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover i {
+            transform: scale(1.2);
+            color: #cc0000;
+        }
+        
+        .feature-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: #FF0000;
+            font-weight: 400;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover h3 {
+            color: #cc0000;
+        }
+
+        .feature-item p {
+            color: #222;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover p {
+            color: #333;
+        }
+        
+        /* Footer */
+        footer {
+            background: white;
+            color: #222;
+            text-align: center;
+            padding: 3rem 0 1.5rem;
+            border-top: 2px solid #FF0000;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .footer-logo {
+            font-size: 2.2rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+            color: #222;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-links a {
+            color: #FF0000;
+            text-decoration: none;
+            margin: 0 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: #CC0000;
+            text-decoration: underline;
+            transform: translateY(-2px);
+        }
+        
+        .copyright {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(0, 0, 0, 0.2);
+            width: 100%;
+            color: #222;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 900px) {
+            .gallery-flag {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 8/5;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.4rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            .bag-grid, .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .intro, .gallery, .about, .features {
+                padding: 2.5rem 0;
+            }
+            
+            .hero-banner {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Классические женские сумки Китая</h1>
+            <p>Элегантность и традиции в каждом стежке</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#home" class="active">Главная</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#history">История</a></li>
+                <li><a href="#features">Особенности</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="hero-banner">
+            <img src="sumka5.jpg">
+        </div>
+    </div>
+    
+    <main>
+        <section id="home" class="intro">
+            <div class="container">
+                <h2>Откройте для себя вечную элегантность</h2>
+                <p>Классические китайские женские сумки представляют собой многовековое искусство, культурное наследие и изысканное мастерство. Эти прекрасные аксессуары сочетают в себе функциональность и символическое значение, отражая богатую историю и эстетические традиции Китая.</p>
+                <p>Каждое изделие рассказывает историю через свои материалы, вышивку и элементы дизайна, создавая мост между древними традициями и современной модой.</p>
+            </div>
+        </section>
+        
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <div class="gallery-header">
+                    <div class="gallery-flag">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/800px-Flag_of_the_People%27s_Republic_of_China.svg.png" alt="Chinese Flag">
+                    </div>
+                    <h2>Галерея изысканных изделий</h2>
+                </div>
+                <div class="bag-grid">
+                    <div class="bag-item">
+                        <div class="bag-image">
+                            <img src="sumka1.jpg" alt="Вышитая шелковая сумка">
+                        </div>
+                        <div class="bag-info">
+                            <h3> Jing (晶)</h3>
+                            <p>Нежная шелковая сумка с традиционной вышивкой цветочными мотивами и символическими узорами времен династии Цин.</p>
+  
+                        </div>
+                    </div>
+                    
+                    <div class="bag-item">
+                        <div class="bag-image">
+                            <img src="sumka2.jpg" alt="Придворная сумка">
+                        </div>
+                        <div class="bag-info">
+                            <h3> Hua (华)</h3>
+                            <p>Роскошная сумка, которую носили знатные женщины во времена древних китайских династий, украшенная драгоценными материалами и замысловатыми деталями.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bag-item">
+                        <div class="bag-image">
+                            <img src="sumka3.jpg" alt="Народная вышитая сумка">
+                        </div>
+                        <div class="bag-info">
+                            <h3> Yan (燕)</h3>
+                            <p>Красочная сумка, демонстрирующая региональные техники вышивки и узоры из разных провинций Китая.</p>
+                        </div>
+                    </div>
+
+                    <div class="bag-item">
+                        <div class="bag-image">
+                            <img src="sumka4.jpg" alt="Свадебная сумка">
+                        </div>
+                        <div class="bag-info">
+                            <h3> Yue (悦)</h3>
+                            <p>Традиционная сумка, используемая в китайских свадебных церемониях, украшенная символами удачи и процветания.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bag-item">
+                        <div class="bag-image">
+                            <img src="2018.jpg" alt="Пятая сумка">
+                        </div>
+                        <div class="bag-info">
+                            <h3> Ting (婷)</h3>
+                            <p>Описание пятой сумки и ее особенностей.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bag-item">
+                        <div class="bag-image">
+                            <img src="sumka6.jpg" alt="Шестая сумка">
+                        </div>
+                        <div class="bag-info">
+                            <h3> Lan (兰)</h3>
+                            <p>Описание шестой сумки и ее особенностей.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="history" class="about">
+            <div class="container">
+                <h2>Историческое значение</h2>
+                <div class="about-content">
+                    <p>Китайские женские сумки развивались на протяжении тысячелетий, причем каждая династия вносила свой уникальный стиль и техники. От практичных мешочков до сложных статусных символов, эти аксессуары отражали социальное положение, региональную идентичность и личный вкус.</p>
+                    <p>Замысловатая вышивка часто содержала символические значения — пионы для богатства, лотос для чистоты и фениксы для изящества — что делало каждую сумку не просто аксессуаром, а повествовательным произведением.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Ремесленное мастерство</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-ribbon"></i>
+                        <h3>Изысканная вышивка</h3>
+                        <p>Замысловатая ручная вышивка с использованием шелковых нитей с символическими мотивами и узорами.</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-feather-alt"></i>
+                        <h3>Премиальные материалы</h3>
+                        <p>Тонкий шелк, парча и атлас с традиционными китайскими узорами и рисунками.</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-history"></i>
+                        <h3>Исторические дизайны</h3>
+                        <p>Аутентичные репродукции сумок различных китайских династий и регионов.</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-palette"></i>
+                        <h3>Символические цвета</h3>
+                        <p>Традиционные цветовые схемы с культурной значимостью и смыслом.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Китайская Элегантность</div>
+                <div class="footer-links">
+                    <a href="#home">Главная</a>
+                    <a href="#gallery">Галерея</a>
+                    <a href="#history">История</a>
+                    <a href="#features">Особенности</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <div class="copyright">
+                    <p>Коллекция классических китайских женских сумок &copy; 2025</p>
+                    <p>Разработано для легкой настройки заголовков, текста и изображений</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
